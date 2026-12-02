@@ -68,3 +68,5 @@ package.json
 project.lock.json
 x64/
 x86/
+.idea/sonarlint.xml
+.idea/kubernetes/configs/kubeconfig_*
