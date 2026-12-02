@@ -15,7 +15,7 @@ public static class ServiceCollectionExtensions
 #pragma warning restore S3236
 
         services
-            .AddRefitClient<IDemoApiClient>()
+            .AddRefitGeneratedClient<IDemoApiClient>(DemoApiJsonContext.Default)
             .ConfigureHttpClient(c => c.BaseAddress = new Uri(baseUrl));
 
         return services;
